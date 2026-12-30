@@ -35,9 +35,9 @@
   <circle cx="62" cy="36" r="5" fill="#f0c86b" fill-opacity="0.75"/>
   <circle cx="80" cy="36" r="5" fill="#c8f06b" fill-opacity="0.85"/>
   <text x="104" y="40" fill="#a8a59b" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.4">DAWGY-STUDIO · OPEN AUDIO ENGINEERING &amp; MCP</text>
-  <rect x="976" y="24" width="184" height="24" rx="12" fill="#1d1f1a" stroke="#c8f06b" stroke-opacity="0.35" stroke-width="1"/>
-  <circle cx="992" cy="36" r="3.5" fill="#c8f06b"/>
-  <text x="1004" y="40" fill="#e6e3da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.6">studio.daw.gy · 48 kHz</text>
+  <rect x="944" y="24" width="216" height="24" rx="12" fill="#1d1f1a" stroke="#c8f06b" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="960" cy="36" r="3.5" fill="#c8f06b"/>
+  <text x="972" y="40" fill="#e6e3da" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" letter-spacing="0.4">studio.daw.gy · 48 kHz</text>
 
   <!-- Brand emblem (exact DAWgy 6-bar waveform mark) -->
   <g transform="translate(64, 96)">
@@ -53,11 +53,12 @@
   </g>
 
   <!-- Title & subtitle -->
-  <text x="202" y="144" fill="#f5f2eb" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">DAWgy Studio</text>
-  <text x="204" y="182" fill="#b8b4a8" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Free browser DAW for humans and AI agents — Rust/WASM DSP &amp; hosted MCP.</text>
+  <text x="202" y="138" fill="#f5f2eb" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">DAWgy Studio</text>
+  <text x="204" y="172" fill="#c5c1b5" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Free browser DAW for humans and AI agents.</text>
+  <text x="204" y="198" fill="#9a968b" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Zero-allocation Rust/WASM DSP &amp; hosted MCP.</text>
 
   <!-- Feature pills -->
-  <g transform="translate(204, 206)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
+  <g transform="translate(204, 218)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">
     <rect x="0" y="0" width="134" height="28" rx="7" fill="#1b1d17" stroke="#c8f06b" stroke-opacity="0.35"/>
     <text x="14" y="18" fill="#c8f06b">#![no_std] WASM</text>
 
