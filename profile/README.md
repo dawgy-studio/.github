@@ -13,6 +13,8 @@
   &nbsp;·&nbsp;
   <a href="https://daw.gy/guides"><strong>Production Guides</strong></a>
   &nbsp;·&nbsp;
+  <a href="https://daw.gy/dawproject-reaper"><strong>DAW Interchange Guide</strong></a>
+  &nbsp;·&nbsp;
   <a href="https://studio.daw.gy/tools"><strong>Free Audio Tools</strong></a>
   &nbsp;·&nbsp;
   <a href="https://daw.gy/pricing"><strong>Pricing</strong></a>
@@ -31,6 +33,11 @@ We open-source our standalone audio-thread DSP engines, WebAssembly cores, and p
 | [**`dawgy-mcp`**](https://github.com/dawgy-studio/dawgy-mcp) | TypeScript · JSON Schema · MCP | 18 compact / 192 expert tools | MIT | Official `server.json` registry manifest, machine-readable MCP tool contract, the `dawgy-producer` Agent Skill, client configs, and reproducible verification workflows. |
 | [**`dawgy-nam-wasm`**](https://github.com/dawgy-studio/dawgy-nam-wasm) | Rust `#![no_std]` · WASM · TypeScript | **31 KB** `.wasm` | MIT | Pure-Rust, zero-dependency, zero-allocation Neural Amp Modeler (`.nam` WaveNet + LSTM) + 48 kHz cabinet IR convolver + 3-band tone stack for browser `AudioWorklet` and native Rust. |
 | [**`dawgy-dsp-core`**](https://github.com/dawgy-studio/dawgy-dsp-core) | Rust `#![no_std]` · WASM · TypeScript | **24 KB** `.wasm` | MIT | Pure-Rust, zero-allocation physical modeling (`PluckedString`, `BowedString`) and partitioned convolution (`Convolver`) with native `cargo test` ↔ `wasm32` parity. |
+| [**`daw-interchange`**](https://github.com/dawgy-studio/daw-interchange) | TypeScript · Browser & Node | 10+ DAW formats | MIT | Zero-dependency project interchange for Ableton Live `.als`, FL Studio `.flp`, REAPER `.rpp`, DAWproject, Logic Pro, LMMS, Ardour, MIDI, and stems ZIPs — with honest missing-media and plug-in reports. |
+
+## Move a DAW Project into Studio
+
+Read the [DAW interchange guide](https://daw.gy/dawproject-reaper) to bring an Ableton Live, FL Studio, REAPER, Logic Pro, LMMS, or DAWproject session into [DAWgy Studio](https://studio.daw.gy), or inspect a BandLab, Soundtrap, or Suno stem ZIP. Everything runs locally in the browser with no upload, and the [DAW Project Converter](https://studio.daw.gy/tools/daw-converter) is free to try.
 
 ## Connect an AI Agent to DAWgy Studio
 
